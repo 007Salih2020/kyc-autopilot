@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  web:
+    build: .
+    ports:
+      - "8505:8000"
+    environment:
+      PORT: 8000
+      DATABASE_URL: sqlite+aiosqlite:///./kyc_auto.db
+      OFFLINE_DEMO_MODE: "true"
+      APP_ENV: development
+    env_file:
+      - .env

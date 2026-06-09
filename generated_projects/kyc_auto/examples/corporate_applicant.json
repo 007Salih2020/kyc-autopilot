@@ -1,0 +1,65 @@
+{
+  "application_type": "corporate",
+  "submitted_by": "ops-user@bank.com",
+  "applicant_data": {
+    "company_legal_name": "CLEAN TECH INNOVATIONS LTD",
+    "registration_number": "55667788",
+    "country_of_incorporation": "GB",
+    "business_address": "42 Innovation Drive, Manchester, M1 2AB",
+    "business_postcode": "M12AB",
+    "industry_type": "Research and Development",
+    "employee_count": 42,
+    "annual_turnover_eur": 7800000,
+    "enterprise_size_classification": "small",
+    "enterprise_size_standard": "EU Commission Recommendation 2003/361/EC",
+    "enterprise_size_notes": "Derived from 42 employees and annual turnover EUR 7,800,000.00. Balance-sheet total is not collected in this demo.",
+    "trade_registry_record": "Manchester Trade Registry extract ref MTR-2026-00421, registered seat Manchester, last updated 2026-01-12",
+    "responsible_manager": {
+      "name": "Emma Clark",
+      "title": "Managing Director"
+    },
+    "shareholders": [
+      {
+        "name": "Alice Green",
+        "ownership_percentage": 70,
+        "jurisdiction": "GB",
+        "is_corporate": false
+      },
+      {
+        "name": "Bob White",
+        "ownership_percentage": 30,
+        "jurisdiction": "GB",
+        "is_corporate": false
+      }
+    ],
+    "authorized_signatories": [
+      {
+        "name": "Emma Clark",
+        "title": "Managing Director",
+        "signing_rule": "sole"
+      },
+      {
+        "name": "Alice Green",
+        "title": "Director",
+        "signing_rule": "joint"
+      }
+    ],
+    "beneficial_owners": [
+      {
+        "name": "Alice Green",
+        "ownership_percentage": 70,
+        "nationality": "GB",
+        "is_corporate": false,
+        "jurisdiction": "GB"
+      },
+      {
+        "name": "Bob White",
+        "ownership_percentage": 30,
+        "nationality": "GB",
+        "is_corporate": false,
+        "jurisdiction": "GB"
+      }
+    ],
+    "ownership_complexity_indicator": "simple"
+  }
+}

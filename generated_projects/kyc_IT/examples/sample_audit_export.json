@@ -1,0 +1,52 @@
+{
+  "application_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "total_events": 8,
+  "events": [
+    {
+      "id": "evt-001",
+      "event_type": "workflow_started",
+      "actor": "system",
+      "step": "start",
+      "notes": "Starting KYC workflow for KYC-20240315-A3F7",
+      "risk_score_snapshot": null,
+      "confidence_snapshot": null,
+      "created_at": "2024-03-15T10:00:00Z"
+    },
+    {
+      "id": "evt-002",
+      "event_type": "rule_triggered",
+      "actor": "rules_engine",
+      "step": "RULE-002-PEP",
+      "notes": "Applicant identified as Politically Exposed Person",
+      "risk_score_snapshot": "25",
+      "confidence_snapshot": "0.90",
+      "created_at": "2024-03-15T10:00:01Z"
+    },
+    {
+      "id": "evt-003",
+      "event_type": "decision_created",
+      "actor": "system",
+      "step": "decision",
+      "notes": "Decision: REVIEW",
+      "risk_score_snapshot": "25",
+      "confidence_snapshot": "0.90",
+      "created_at": "2024-03-15T10:00:02Z"
+    },
+    {
+      "id": "evt-004",
+      "event_type": "routed_to_review",
+      "actor": "system",
+      "step": "review_queue",
+      "notes": "Routed to human review: PEP match — enhanced due diligence required",
+      "created_at": "2024-03-15T10:00:02Z"
+    },
+    {
+      "id": "evt-005",
+      "event_type": "review_completed",
+      "actor": "analyst@bank.com",
+      "step": "human_review",
+      "notes": "Human review completed: approved by analyst@bank.com",
+      "created_at": "2024-03-15T11:30:00Z"
+    }
+  ]
+}

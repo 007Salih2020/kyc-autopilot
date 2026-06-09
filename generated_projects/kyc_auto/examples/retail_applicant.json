@@ -1,0 +1,16 @@
+{
+  "application_type": "retail",
+  "submitted_by": "ops-user@bank.com",
+  "applicant_data": {
+    "first_name": "John",
+    "last_name": "Doe",
+    "full_name": "John Doe",
+    "date_of_birth": "1985-03-15",
+    "nationality": "GB",
+    "residential_address": "123 High Street, London, SW1A 1AA",
+    "postcode": "SW1A1AA",
+    "tax_residency": "GB",
+    "identification_type": "passport",
+    "identification_number": "GB123456789"
+  }
+}
